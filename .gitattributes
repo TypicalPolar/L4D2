@@ -1,0 +1,5 @@
+# Linux needs these files with LF line endings, even when edited on Windows.
+*.sh  text eol=lf
+*.sp  text eol=lf
+*.inc text eol=lf
+*.cfg text eol=lf
