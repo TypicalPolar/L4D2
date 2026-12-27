@@ -15,7 +15,7 @@ sourcemod_latest_url="https://sourcemod.net/latest.php?branch=stable&os=linux&ve
 server_ip=$(dig @resolver4.opendns.com myip.opendns.com +short) # Gathers the WAN IP of current workstation
 server_cfg="server.cfg"
 game_map="c1m4_atrium"
-extra_parameters="-tickrate 100"
+extra_parameters=""
 
 # Installing Dependencies
 sudo apt install -y wget screen lib32gcc-s1
